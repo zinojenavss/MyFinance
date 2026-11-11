@@ -66,7 +66,7 @@ Some features that could be introduced in future versions include:
 
 **Developed by: Ewhomazino Ajenavi Emmanuel**
 
-Aspiring Web Developer | Front-End Development
+Aspiring Web Developer | Front-End Development.
 
 Built with HTML, CSS, and JavaScript as a personal project to practise and demonstrate my web development skills.
 
