@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyFinance - Expense Tracker</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>MyFinance</h2>
+
+        <nav>
+            <a href="#welcome">Home</a>
+            <a href="#transactions">Transactions</a>
+            <a href="#About">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome" id="welcome">
+            <h1>Welcome back!</h1>
+            <p>Here's an overview of your finances.</p>
+        </section>
+
+        <section class="summary">
+
+            <div class="card balance">
+                <h3>Total Balance</h3>
+                <h1 id="balance">₦0.00</h1>
+                <p>Your available balance</p>
+            </div>
+
+            <div class="card income">
+                <h3>Total Income</h3>
+                <h1 id="income">₦0.00</h1>
+                <p>Money received</p>
+            </div>
+
+            <div class="card expenses">
+                <h3>Total Expenses</h3>
+                <h1 id="expenses">₦0.00</h1>
+                <p>Money spent</p>
+            </div>
+
+        </section>
+
+        <section class="add-transaction" id="add-transaction">
+            <h2>Add Transaction</h2>
+            <input type="text" id="description" placeholder="Transaction description">
+            <input type="number" id="amount" placeholder="Enter Amount">
+            <select name="" id="category">
+                <option value="Food">Food</option>
+                <option value="Transport">Transport</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Bills">Bills</option>
+                <option value="Salary">Salary</option>
+                <option value="Business">Business</option>
+                <option value="Other">Other</option>
+            </select>
+            <select name="type" id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            
+            </select>
+            <button id="add-button">Add Transaction</button>
+        </section>
+
+        <section class="transactions" id="transactions">
+
+            <h2>Recent Transactions</h2>
+            <select name="" id="filter-type">
+                <option value="all">All Transactions</option>
+                <option value="income">Income Only</option>
+                <option value="expense">Expenses Only</option>
+            </select>
+            <div class="transaction-list" id="transaction-list">
+                <p class="empty-message">
+                    No transactions yet. Start by adding your income and expenses.
+                 </p>
+            </div>
+            
+
+        </section>
+        <section class="About" id="About">
+            <h2>About MyFinance</h2>
+            <p>
+            MyFinance is a simple personal expense tracker designed to help users manage their finances more effectively. It provides an easy way to record income and expenses, monitor spending habits, and keep track of available balances. With features such as transaction categorisation, income and expense summaries, filtering, and automatic data storage, MyFinance makes everyday financial management easier and more organised.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
